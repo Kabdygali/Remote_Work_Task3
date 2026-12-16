@@ -101,15 +101,16 @@ Clone the repository:
 ```bash
 git clone https://github.com/Kabdygali/Remote_Work_Task3.git
 cd Remote_Work_Task3
+```
 
-Create and activate the Conda environment:
+### Create and activate the Conda environment
 
 ```bash
 conda env create -f environment.yml
 conda activate burnout-study
 ```
 
-Alternatively, install dependencies using pip:
+### Alternatively, install dependencies using pip
 
 ```bash
 pip install -r requirements.txt
