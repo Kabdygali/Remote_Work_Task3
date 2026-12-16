@@ -2,9 +2,9 @@
 
 ## 1. Overview of the Results
 
-This section presents the statistical findings of the study examining the relationships between remote work formats, psychosocial factors, and employee emotional burnout.
+This section presents the statistical findings of the study examining the relationships between remote work arrangements, psychosocial factors, and employee emotional burnout.
 
-The analysis was conducted using a dataset containing 229 observations. The main outcome variable was employee burnout (BK). The explanatory variables included telepressure (TP), job autonomy (AUT), availability norms (Socnorm), after-hours work (Werk_buitenwerktijd), and work arrangement.
+The analysis was conducted using a dataset containing 229 observations. The main outcome variable was employee burnout (BK). The explanatory variables included telepressure (TP), job autonomy (AUT), availability norms (Socnorm), work outside regular working hours (Werk_buitenwerktijd), and work arrangement.
 
 The statistical analysis included reliability assessment, descriptive statistics, Spearman correlation analysis, multiple linear regression with HC3 robust standard errors, Kruskal–Wallis group comparisons, and predictive model evaluation using five-fold cross-validation.
 
@@ -23,7 +23,7 @@ The results indicated high internal consistency across all four main constructs:
 | Job Autonomy | 0.853 |
 | Availability Norms | 0.915 |
 
-All Cronbach's alpha coefficients exceeded the commonly used threshold of 0.70. This indicates that the items within each scale demonstrated good to excellent internal consistency.
+All Cronbach's alpha coefficients exceeded the commonly used threshold of 0.70. This indicates good to excellent internal consistency among the items within each scale.
 
 The burnout scale showed the highest reliability (α = 0.947), followed by availability norms (α = 0.915), telepressure (α = 0.898), and job autonomy (α = 0.853).
 
@@ -50,21 +50,21 @@ The main correlation results are summarized below:
 | Availability Norms – Burnout | 0.205 | 0.0018 | Significant positive association |
 | After-hours Work – Burnout | -0.012 | 0.861 | Not significant |
 
-These findings provide initial evidence that psychosocial factors, particularly telepressure and job autonomy, are associated with employee burnout. However, correlation analysis does not establish causal relationships.
+These findings provide evidence that psychosocial factors, particularly telepressure and job autonomy, are associated with employee burnout. However, correlation analysis does not establish causal relationships.
 
 ## 4. Multiple Linear Regression Analysis
 
 A multiple linear regression model was estimated to examine whether work arrangement and psychosocial factors were associated with employee burnout when considered simultaneously.
 
-The dependent variable was overall burnout (BK). The independent variables included work format, after-hours work, telepressure, job autonomy, and availability norms.
+The dependent variable was overall burnout (BK). The independent variables included work arrangement, after-hours work, telepressure, job autonomy, and availability norms.
 
-HC3 heteroscedasticity-robust standard errors were applied to improve the reliability of statistical inference in the presence of potential heteroscedasticity.
+HC3 heteroscedasticity-robust standard errors were applied to account for potential heteroscedasticity and obtain robust statistical inference.
 
 ### 4.1. Overall Model Performance
 
 The regression model was statistically significant (F = 9.289, p < 0.001).
 
-The model explained approximately 20.3% of the variation in employee burnout (R² = 0.203), while the adjusted R² was 0.181. This indicates that the included predictors accounted for a moderate proportion of the observed variation in burnout.
+The model explained approximately 20.3% of the variation in employee burnout (R² = 0.203), while the adjusted R² was 0.181. This indicates that the included predictors accounted for a portion of the observed variation in burnout.
 
 | Model Statistic | Value |
 |---|---:|
@@ -79,9 +79,9 @@ The model explained approximately 20.3% of the variation in employee burnout (R�
 
 The regression results showed that telepressure had a statistically significant positive association with burnout (β = 0.4722, p = 0.0005).
 
-Holding the other predictors constant, a one-unit increase in telepressure was associated with an estimated 0.4722-unit increase in burnout. This finding suggests that employees experiencing stronger pressure to respond to work-related communications tended to report higher burnout.
+Holding the other predictors constant, a one-unit increase in telepressure was associated with an estimated 0.4722-unit increase in burnout. This suggests that employees experiencing stronger pressure to respond to work-related communications tended to report higher burnout.
 
-Job autonomy demonstrated a statistically significant negative association with burnout (β = -1.1490, p = 0.0008). A one-unit increase in autonomy was associated with an estimated 1.1490-unit decrease in burnout, holding the other predictors constant. This finding highlights the potential importance of perceived control and independence in the work environment.
+Job autonomy demonstrated a statistically significant negative association with burnout (β = -1.1490, p = 0.0008). A one-unit increase in autonomy was associated with an estimated 1.1490-unit decrease in burnout, holding the other predictors constant.
 
 Work arrangement was also relevant. Compared with the reference category of full-time work from home, part-time work from home was associated with significantly lower burnout (β = -5.4574, p = 0.0013).
 
@@ -114,11 +114,11 @@ The models were evaluated using Root Mean Squared Error (RMSE), Mean Absolute Er
 
 The following models were compared:
 
-- M0: Mean baseline model.
-- M1: Work arrangement only.
-- M2: After-hours work.
-- M3: Telepressure and availability norms.
-- M4: Telepressure, availability norms, and job autonomy.
+- **M0:** Mean baseline model.
+- **M1:** Work arrangement only.
+- **M2:** After-hours work.
+- **M3:** Telepressure and availability norms.
+- **M4:** Telepressure, availability norms, and job autonomy.
 
 The results are presented below:
 
@@ -138,7 +138,7 @@ Compared with the mean baseline model (M0), M4 reduced RMSE by approximately 7.1
 
 These findings suggest that adding psychosocial predictors, particularly telepressure and job autonomy, improved predictive performance compared with using work arrangement alone.
 
-However, the predictive performance remained moderate. The cross-validation results provide descriptive evidence of improvement, but no formal statistical test of the differences between model performance estimates was conducted.
+However, predictive performance remained moderate. The cross-validation results provide descriptive evidence of improvement, but no formal statistical test of the differences between model performance estimates was conducted.
 
 ## 6. Differences Across Work Arrangements
 
@@ -167,7 +167,7 @@ Importantly, the Kruskal–Wallis test identifies whether at least one group dif
 
 The statistical findings were evaluated against the three research hypotheses.
 
-### H1: Psychosocial factors are associated with employee burnout.
+**H1: Higher telepressure is positively associated with employee burnout, while greater job autonomy is negatively associated with burnout.**
 
 The results supported H1.
 
@@ -177,7 +177,9 @@ Job autonomy showed a significant negative correlation with burnout (ρ = -0.319
 
 Therefore, both relationships were consistent with the expected directions.
 
-### H2: Burnout levels differ across work arrangements.
+Availability norms also showed a significant positive bivariate association with burnout, but they were not statistically significant in the adjusted regression model. After-hours work did not show a significant association with burnout in either the correlation or adjusted regression analysis.
+
+**H2: Burnout levels differ across work arrangements.**
 
 The results supported H2.
 
@@ -185,7 +187,7 @@ The Kruskal–Wallis test identified statistically significant differences in ov
 
 Significant differences were also observed for exhaustion and mental distance. However, the specific group pairs responsible for these differences require further post-hoc analysis.
 
-### H3: Psychosocial predictors improve burnout prediction beyond work arrangement alone.
+**H3: Psychosocial predictors improve burnout prediction beyond work arrangement alone.**
 
 The results provided descriptive support for H3.
 
@@ -215,12 +217,12 @@ Because the study uses cross-sectional secondary survey data, the results cannot
 
 The main findings can be summarized as follows:
 
-1. All four main measurement scales demonstrated good to excellent internal consistency, with Cronbach's alpha values ranging from 0.853 to 0.947.
-2. Telepressure was positively associated with burnout, while job autonomy was negatively associated with burnout.
-3. Telepressure and job autonomy remained statistically significant predictors in the multiple regression model.
-4. Part-time work from home was associated with lower burnout compared with full-time work from home in the adjusted regression model.
-5. Overall burnout, exhaustion, and mental distance differed significantly across work arrangement groups.
-6. The predictive model incorporating psychosocial factors and job autonomy performed better than the work-arrangement-only model.
-7. The results support the importance of psychosocial factors in understanding employee burnout, while the cross-sectional design limits causal interpretation.
+- All four main measurement scales demonstrated good to excellent internal consistency, with Cronbach's alpha values ranging from 0.853 to 0.947.
+- Telepressure was positively associated with burnout, while job autonomy was negatively associated with burnout.
+- Telepressure and job autonomy remained statistically significant predictors in the multiple regression model.
+- Part-time work from home was associated with lower burnout compared with full-time work from home in the adjusted regression model.
+- Overall burnout, exhaustion, and mental distance differed significantly across work arrangement groups.
+- The predictive model incorporating psychosocial factors and job autonomy performed better than the work-arrangement-only model.
+- The results support the importance of psychosocial factors in understanding employee burnout, while the cross-sectional design limits causal interpretation.
 
-In conclusion, the study provides evidence that psychosocial factors, particularly telepressure and job autonomy, are significantly associated with employee burnout beyond work arrangement alone.
+In conclusion, the study provides evidence that psychosocial factors, particularly telepressure and job autonomy, are significantly associated with employee burnout alongside work arrangement. The findings should be interpreted as associations rather than causal effects.
