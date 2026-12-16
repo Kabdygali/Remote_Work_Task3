@@ -1,0 +1,30 @@
+Project: Remote Work Burnout Study
+
+Dataset name:
+Data social norm, telepressure, autonomy, burnout
+
+Repository:
+DANS Data Station
+
+Dataset URL:
+https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
+
+Final analytical sample:
+229 observations
+
+Data type:
+Secondary quantitative survey data
+
+Research variables:
+- Work format
+- Emotional exhaustion
+- Mental distance
+- Emotional impairment
+- Cognitive impairment
+- Telepressure
+- Autonomy
+- Social norms
+
+Note:
+The original dataset should be accessed from its official repository.
+Raw data are not included in this GitHub repository unless redistribution is permitted.
