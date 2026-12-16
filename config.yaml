@@ -1,0 +1,49 @@
+project:
+  name: Remote_Work_Burnout_Final
+  university: Narxoz University
+  authors:
+    - Zhansaya Nurdaulet
+    - Nazerke Kabygali
+
+dataset:
+  doi: "10.17026/DANS-Z9B-7FEJ"
+  path: data/burnout_remote_work.csv
+  format: csv
+  expected_rows: 229
+  expected_columns: 54
+
+variables:
+  target: BK
+  work_format: Thuiswerk
+  after_hours_work: Werk_buitenwerktijd
+  telepressure: TP
+  autonomy: AUT
+  availability_norms: Socnorm
+  exhaustion: Uitputting
+  mental_distance: Mentdist
+
+analysis:
+  significance_level: 0.05
+  confidence_level: 0.95
+  reliability_threshold: 0.70
+  correlation_method: spearman
+  regression_method: OLS
+  robust_covariance: HC3
+  multiple_testing_correction: holm
+  vif_threshold: 5
+
+cross_validation:
+  n_splits: 5
+  stratify_by: work_format
+  random_state: 42
+
+metrics:
+  - RMSE
+  - MAE
+  - R2
+
+output:
+  results_dir: results
+  figures_dir: figures
+  logs_dir: logs
+  figure_dpi: 300
