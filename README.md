@@ -99,9 +99,8 @@ remote-work-burnout-study/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/remote-work-burnout-study.git
-cd remote-work-burnout-study
-```
+git clone https://github.com/Kabdygali/Remote_Work_Task3.git
+cd Remote_Work_Task3
 
 Create and activate the Conda environment:
 
