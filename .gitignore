@@ -1,0 +1,17 @@
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+.DS_Store
+Thumbs.db
+
+*.log
+.pytest_cache/
+
+# Private or restricted raw datasets
+*.sav
+*.xlsx
