@@ -1,77 +1,99 @@
-The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors
-Research Project — Statistics and Data Science
+# The Impact of Remote Work Formats on Employee Emotional Burnout: Focusing on Boundary Blurring and Psychosocial Stressors
 
-1. Research Overview
+**Research Project — Statistics and Data Science**
+
+## 1. Research Overview
+
 This research examines the relationship between remote work formats, work-life boundary blurring, psychosocial stressors, and employee emotional burnout.
 
-The study focuses on telepressure, autonomy, social norms, and work-related activities outside regular working hours.
+The study focuses on workplace telepressure, job autonomy, social availability norms, and work-related activities outside regular working hours.
 
-2. Research Objectives
-Examine the relationship between psychosocial factors and employee burnout.
-Compare burnout outcomes across different remote work formats.
-Evaluate the internal consistency of questionnaire scales.
-Investigate the relationships between telepressure, autonomy, social norms, and burnout.
-Explore the potential moderating role of work format.
-3. Dataset
-The study uses secondary quantitative survey data from the DANS Data Station repository.
+The research applies quantitative statistical methods to investigate how these workplace factors are associated with employee burnout.
 
-Dataset: Data social norm, telepressure, autonomy, burnout
+## 2. Research Objectives
 
-Source: DANS Data Station
+The main objectives of this research are:
 
-Dataset DOI: https://doi.org/10.17026/DANS-Z9B-7FEJ
+- To examine the relationship between psychosocial factors and employee burnout.
+- To compare burnout outcomes across different remote work formats.
+- To evaluate the internal consistency of questionnaire scales.
+- To investigate relationships between telepressure, autonomy, social norms, and burnout.
+- To explore the potential moderating role of work format.
 
-Original dataset: https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
+## 3. Dataset
 
-Final analytical sample: 229 observations.
-Data type: Secondary quantitative survey data.
-Raw data are not redistributed in this repository unless permitted by the original data license.
-4. Research Variables
-Work format
-Emotional exhaustion
-Mental distance
-Emotional impairment
-Cognitive impairment
-Telepressure
-Autonomy
-Social norms
-Work outside regular working hours
-5. Statistical Methods
+The study uses secondary quantitative survey data obtained from the DANS Data Station repository.
+
+**Dataset:** Data social norm, telepressure, autonomy, burnout
+
+**Source:** DANS Data Station
+
+**Dataset DOI:** https://doi.org/10.17026/DANS-Z9B-7FEJ
+
+**Original dataset:** https://ssh.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/DANS-Z9B-7FEJ
+
+**Final analytical sample:** 229 observations
+
+**Data type:** Secondary quantitative survey data.
+
+The original dataset is not redistributed in this repository unless permitted by the original data license.
+
+## 4. Research Variables
+
+The study examines the following variables:
+
+- Remote work format
+- Emotional exhaustion
+- Mental distance
+- Emotional impairment
+- Cognitive impairment
+- Workplace telepressure
+- Job autonomy
+- Social availability norms
+- Work outside regular working hours
+
+Employee burnout is the main outcome of the research.
+
+## 5. Statistical Methods
+
 The research uses the following statistical techniques:
 
-Descriptive statistics
-Cronbach's alpha reliability analysis
-Spearman rank correlation
-Kruskal–Wallis test
-Multiple linear regression
-HC3 heteroscedasticity-robust standard errors
-Moderation analysis
-6. Repository Structure
-remote-work-burnout-study/
+- Descriptive statistics
+- Cronbach's alpha reliability analysis
+- Spearman rank correlation
+- Kruskal–Wallis test
+- Pairwise Mann–Whitney U tests with Holm correction
+- Multiple linear regression
+- HC3 heteroscedasticity-robust standard errors
+- Moderation analysis
+- Variance Inflation Factor (VIF)
+- Five-fold cross-validation
+
+## 6. Repository Structure
+
+```text
+Remote_Work_Task3/
 │
 ├── data/
-│   └── sample/
-│       └── dataset_source.txt
+│
+├── docs/
+│   ├── research_proposal.md
+│   ├── literature_review.md
+│   ├── methodology.md
+│   └── domain_model.md
 │
 ├── figures/
-│   ├── correlation_heatmap.png
-│   └── exhaustion_by_work_format.png
+│
+├── logs/
 │
 ├── notebooks/
-│   └── remote_work_burnout_final_analysis.ipynb
+│   └── remote_work_burnout_final_analysis (1).ipynb
 │
-├── outputs/
-│   ├── correlation_results.csv
-│   ├── descriptive_statistics.csv
-│   └── kruskal_results.csv
-│
-├── paper/
+├── results/
 │
 ├── src/
-│   ├── data_preprocessing.py
-│   ├── statistical_analysis.py
-│   ├── visualization.py
-│   └── main.py
+│   ├── main.py
+│   └── prepare_data.py
 │
 ├── config.yaml
 ├── environment.yml
@@ -80,52 +102,92 @@ remote-work-burnout-study/
 ├── Dockerfile
 ├── LICENSE
 └── README.md
-7. Installation
+```
+
+## 7. Installation
+
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/remote-work-burnout-study.git
-cd remote-work-burnout-study
+```bash
+git clone https://github.com/Kabdygali/Remote_Work_Task3.git
+cd Remote_Work_Task3
+```
+
 Create and activate the Conda environment:
 
+```bash
 conda env create -f environment.yml
 conda activate burnout-study
+```
+
 Alternatively, install dependencies using pip:
 
+```bash
 pip install -r requirements.txt
-8. Dataset Preparation
+```
+
+## 8. Dataset Preparation
+
 Download the original dataset from the official DANS Data Station repository.
 
-Place the dataset in:
+Place the dataset in the following directory:
 
-data/sample/burnout_remote_work.csv
+```text
+data/burnout_remote_work.csv
+```
+
 The original dataset is not included in this repository unless redistribution is permitted.
 
-9. Running the Analysis
-Run the main analysis pipeline:
+## 9. Running the Analysis
 
-python src/main.py
-Alternatively, open the Jupyter Notebook:
+The main analysis is available in the Jupyter Notebook:
 
-notebooks/remote_work_burnout_final_analysis.ipynb
-Run the notebook cells sequentially after providing the required dataset.
+```text
+notebooks/remote_work_burnout_final_analysis (1).ipynb
+```
 
-10. Research Outputs
-The analysis generates:
+Open the notebook using Jupyter Notebook or JupyterLab and execute the cells sequentially after providing the required dataset.
 
-Descriptive statistics tables.
-Spearman correlation results.
-Kruskal–Wallis test results.
-Correlation heatmaps.
-Exhaustion comparison visualizations.
-Results are saved in the outputs/ and figures/ directories.
+The repository also includes Python scripts in the `src/` directory for data preparation and reproducible execution.
 
-11. Authors
-Zhansaya Nurdaulet and Nazerke Kabygali
+## 10. Research Outputs
 
-School of Digital Technologies
-Statistics and Data Science
-Narxoz University
+The analysis generates statistical results and visualizations.
+
+The `results/` directory contains:
+
+- Descriptive statistics
+- Cronbach's alpha reliability results
+- Spearman correlation coefficients and p-values
+- Kruskal–Wallis test results
+- Pairwise Mann–Whitney U test results
+- Primary and secondary regression coefficients
+- VIF results
+- Breusch–Pagan test results
+- Moderation analysis results
+- Cross-validation results
+
+The `figures/` directory contains:
+
+- Correlation heatmaps
+- Burnout comparisons across work formats
+- Telepressure and exhaustion visualizations
+- Regression diagnostic plots
+- Cross-validation performance plots
+
+## 11. Authors
+
+**Zhansaya Nurdaulet and Nazerke Kabygali**
+
+School of Digital Technologies  
+Statistics and Data Science  
+Narxoz University  
 Almaty, Kazakhstan
 
-12. License
-This project is distributed under the MIT License. The original dataset remains subject to its own access and redistribution conditions.
+**Academic Year:** 2026
+
+## 12. License
+
+This project is distributed under the MIT License.
+
+The original dataset remains subject to its own access and redistribution conditions.
