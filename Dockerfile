@@ -10,8 +10,7 @@ COPY config.yaml .
 COPY src/ src/
 COPY data/ data/
 COPY figures/ figures/
-COPY results/ results/
-COPY logs/ logs/
+COPY outputs/ outputs/
 
 CMD ["python", "src/main.py"]
 
