@@ -4,9 +4,9 @@
 
 This study has several limitations that should be considered when interpreting the findings.
 
-First, the research is based on secondary survey data obtained from the DANS Data Station (DOI: 10.17026/DANS-Z9B-7FEJ). The dataset contains 229 observations and 54 variables. Since the data were originally collected for purposes beyond the specific objectives of this research, the available variables may not fully capture all factors that influence employee emotional burnout.
+First, the research is based on secondary survey data obtained from the DANS Data Station (DOI: 10.17026/DANS-Z9B-7FEJ). The dataset contains 229 observations and 54 variables. Since the data were originally collected for purposes beyond the specific objectives of this research, the available variables may not fully capture all factors that influence employee burnout.
 
-Second, the study uses a cross-sectional dataset. Therefore, the relationships identified between telepressure, job autonomy, availability norms, work arrangements, and burnout represent associations rather than causal effects. It is not possible to determine whether these psychosocial factors directly cause changes in burnout levels.
+Second, the study uses a cross-sectional dataset. Therefore, the relationships identified between telepressure, job autonomy, availability norms, work arrangements, and burnout represent associations rather than causal effects. It is not possible to establish whether these psychosocial factors directly cause changes in burnout levels.
 
 Third, the analysis relies on self-reported survey responses. Such data may be affected by response bias, differences in individual interpretation, and limitations in participants' ability to accurately evaluate their own work experiences and psychological conditions.
 
@@ -24,19 +24,21 @@ Several statistical methods were applied, including reliability analysis, Spearm
 
 Although these methods provide useful information about relationships and differences in the data, their results depend on the quality and structure of the available observations.
 
-The regression model explains a portion of the variation in burnout, while other unobserved factors may account for the remaining variation. Furthermore, predictive model performance should be interpreted cautiously because cross-validation results from a single dataset do not guarantee similar performance in other populations.
+The regression model explains approximately 20.3% of the variation in burnout (R² = 0.203). This indicates that other unobserved or unmeasured factors may account for a substantial proportion of the variation.
 
-The group comparison results identify whether statistically significant differences exist among work arrangement categories. However, additional post-hoc tests are required to determine precisely which groups differ from one another.
+Furthermore, predictive model performance should be interpreted cautiously because cross-validation results from a single dataset do not guarantee similar performance in other populations.
+
+The Kruskal–Wallis test identifies whether statistically significant differences exist among work arrangement categories. However, it does not identify precisely which groups differ from one another. Additional post-hoc comparisons would be required to establish specific group differences.
 
 ## 4. Ethical Considerations
 
 This research uses secondary survey data obtained from the DANS Data Station (DOI: 10.17026/DANS-Z9B-7FEJ). The researchers did not directly recruit participants or collect new personal responses for this study.
 
-The dataset used for the analysis does not contain directly identifying personal information, such as participants' names, telephone numbers, or email addresses.
+Based on the dataset fields examined for this project, the analytical dataset does not contain directly identifying personal information, such as participants' names, telephone numbers, or email addresses.
 
-The researchers acknowledge that the available information about the original data collection process, informed consent, and formal ethical approval has not been independently verified for this project. Therefore, no specific claim regarding institutional ethical approval or participant consent is made in this paper.
+The available information about the original data collection process, informed consent, and formal ethical approval has not been independently verified by the researchers. Therefore, no specific claim regarding institutional ethical approval or participant consent is made in this paper.
 
-The dataset is used for academic and research purposes, with reference to its original source. The researchers aim to report the findings accurately and avoid misrepresentation of the data.
+The dataset is used for academic and research purposes, with appropriate reference to its original source. The researchers aim to report the findings accurately and avoid misrepresentation of the data.
 
 ## 5. Data Privacy and Confidentiality
 
@@ -56,4 +58,4 @@ Further research could additionally validate the predictive models using indepen
 
 ## 7. Conclusion
 
-Despite these limitations, the study provides useful evidence regarding the associations between remote work arrangements, psychosocial factors, and employee emotional burnout. The findings highlight the importance of telepressure and job autonomy while emphasizing the need for cautious interpretation due to the cross-sectional nature and secondary source of the data.
+Despite these limitations, the study provides useful evidence regarding the associations between remote work arrangements, psychosocial factors, and employee burnout. The findings highlight the importance of telepressure and job autonomy while emphasizing the need for cautious interpretation due to the cross-sectional nature and secondary source of the data.
